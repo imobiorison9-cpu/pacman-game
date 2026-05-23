@@ -1,0 +1,12 @@
+body {
+    text-align: center;
+}
+
+#board {
+    background-color: black;
+}
+
+#main {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
